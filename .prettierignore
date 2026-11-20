@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+.vercel
+.vscode
+app/routeTree.gen.ts
+coverage
+.agents
+package-lock.json

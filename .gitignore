@@ -2,8 +2,8 @@
 .env
 /node_modules/
 
-# React Router
-/.react-router/
+# Build output
+/dist/
 /build/
 
 .vercel
