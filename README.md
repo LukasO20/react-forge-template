@@ -19,10 +19,10 @@ npm run lint
 
 ## Rotas
 
-Crie os arquivos de rota em `app/routes`. O TanStack Router gera `app/routeTree.gen.ts` durante o desenvolvimento e o build; esse arquivo é automático e não deve ser editado manualmente.
+As rotas são definidas manualmente em `app/routes/index.tsx` com a API code-based do TanStack Router. Cada página pode ficar em seu próprio módulo e ser importada nesse arquivo; as definições de rota ficam privadas e a árvore é exportada como `routeTree`.
 
 - `app/routes/__root.tsx` define o layout compartilhado.
-- `app/routes/index.tsx` define a página inicial (`/`).
-- Arquivos como `app/routes/about.tsx` criam a rota `/about`.
+- `app/routes/index.tsx` registra as rotas e exporta a árvore usada pelo router.
+- Para adicionar uma rota, crie uma rota com `createRoute` e inclua-a em `rootRoute.addChildren([...])`.
 
 O ponto de entrada da aplicação é `app/main.tsx`, e a configuração do Vite fica em `vite.config.ts`.

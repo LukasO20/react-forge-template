@@ -11,7 +11,6 @@ export default defineConfig([
             "**/build/**",
             "**/dist/**",
             "**/coverage/**",
-            "app/routeTree.gen.ts",
             "**/.vercel/**",
             ".agents/**",
         ],

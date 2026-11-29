@@ -16,7 +16,6 @@
         "@eslint-react/eslint-plugin": "^5.30.5",
         "@eslint/js": "^10.0.1",
         "@tailwindcss/vite": "^4.2.2",
-        "@tanstack/router-plugin": "^1.169.0",
         "@types/node": "^22",
         "@types/react": "^19.2.18",
         "@types/react-dom": "^19.2.7",
@@ -31,6 +30,7 @@
         "vitest": "^5.1.0"
     },
     "dependencies": {
+        "@tanstack/react-query": "^5.108.4",
         "@tanstack/react-router": "^1.170.46",
         "react": "^19.3.1",
         "react-dom": "^19.3.1"
