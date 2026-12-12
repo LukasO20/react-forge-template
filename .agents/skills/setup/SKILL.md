@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Configure a newly cloned React Forge project with its project name and API settings. Use when the user asks to initialize or personalize a fresh clone.
+description: Configure a newly cloned React Forge project with its project name and API settings. Use when the user asks to initialize, how project works or personalize a fresh clone.
 ---
 
 # Set up a React Forge project

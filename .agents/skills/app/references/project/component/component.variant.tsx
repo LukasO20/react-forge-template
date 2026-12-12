@@ -1,8 +1,12 @@
 type ComponentVariantProps = {
-    title: string;
+    description: string;
 };
 
-//Component variant will exists depending on the necessity of the main component.
-export const ComponentVariant = ({ title }: ComponentVariantProps) => {
-    return "Content of the component variant";
+/*
+ComponentVariant is a variant of the main component that can be used to demonstrate different styles or behaviors. 
+It accepts props and renders content accordingly. 
+Depending on the main component's requirements, this variant can be included or omitted in the final implementation.
+*/
+export const ComponentVariant = ({ description }: ComponentVariantProps) => {
+    return <p>{description}</p>;
 };

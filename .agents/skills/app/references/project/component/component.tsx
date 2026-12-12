@@ -13,7 +13,7 @@ export const Component = ({ title, content }: ComponentProps) => {
             <p>{content.name} </p>
             <p>{content.description}</p>
             {/* According main component necessity <ComponentVariant /> can be used or removed */}
-            <ComponentVariant title="I'm a example componentvariant" />
+            <ComponentVariant description="I'm a example component variant" />
         </div>
     );
 };
