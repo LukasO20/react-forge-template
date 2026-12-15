@@ -8,6 +8,7 @@
         "preview": "vite preview",
         "format": "prettier --write .",
         "format:check": "prettier --check .",
+        "test": "vitest run --dir app",
         "lint": "eslint .",
         "lint:fix": "eslint . --fix",
         "typecheck": "tsc --noEmit"

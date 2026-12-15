@@ -27,7 +27,7 @@ const canSubmit = isFormValid && hasPermission;
 
 ## Component Vitest
 
-Create a Vitest test for a component when it renders two or more child components.
+Create a test using `Vitest` for components when it renders two or more child components, or when it is located in `app/components/` and requires the use of properties (props) for its functionality.
 
 Read the examples in `./references/project/component/component.test.tsx` and follow the component structure they demonstrate.
 
